@@ -1,217 +1,37 @@
 {
   "dealership": "Duncan Chrysler Dodge Jeep Ram Ltd",
-  "generated_at": "2026-11-18T20:11:29",
-  "vehicle_count": 450,
+  "generated_at": "2026-12-10T13:34:47",
+  "vehicle_count": 459,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
     {
-      "name": "2012 Jeep Grand Cherokee Laredo 4WD/Cruise Control/Keyless Entry/Regularly Serviced",
-      "vin": "1C4RJFAG1CC218017",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8b95bff94673.html",
-      "year": 2012,
-      "make": "Jeep",
-      "model": "Grand Cherokee Laredo 4WD/Cruise Control/Keyless Entry/Regularly Serviced",
-      "condition": "used",
-      "price": 6500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2012 Jeep Grand Cherokee Laredo 4WD/Cruise Control/Keyless Entry/Regularly Serviced",
-      "vin": "1C4RJFAG1CC218017",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8b95bff94673.html",
-      "year": 2012,
-      "make": "Jeep",
-      "model": "Grand Cherokee Laredo 4WD/Cruise Control/Keyless Entry/Regularly Serviced",
-      "condition": "used",
-      "price": 6500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 RAM 1500 Sport | Keyless Entry | Cruise Control| BC Owned| Traction Control| Remote Engine Start|",
-      "vin": "1C6RR7MT0FS776000",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/efda68e574fb.html",
-      "year": 2015,
+      "name": "2016 RAM 1500 4WD Crew Cab 140.5 Rebel | 5.7L V8 | Limited Slip Differential | Bluetooth | Keyless Entry",
+      "vin": "1C6RR7YTXGS274543",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/64e639ca015a.html",
+      "year": 2016,
       "make": "RAM",
       "model": "1500",
-      "condition": "used",
-      "price": 25500.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
-      "name": "2015 RAM 1500 Sport | Keyless Entry | Cruise Control| BC Owned| Traction Control| Remote Engine Start|",
-      "vin": "1C6RR7MT0FS776000",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/efda68e574fb.html",
-      "year": 2015,
+      "name": "2016 RAM 1500 4WD Crew Cab 140.5 Rebel | 5.7L V8 | Limited Slip Differential | Bluetooth | Keyless Entry",
+      "vin": "1C6RR7YTXGS274543",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/64e639ca015a.html",
+      "year": 2016,
       "make": "RAM",
       "model": "1500",
-      "condition": "used",
-      "price": 25500.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
-      "name": "2016 Honda Odyssey EX/No Reported Accidents/Locally Owned/3.5L V6",
-      "vin": "5FNRL5H4XGB501220",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8af54e676391.html",
-      "year": 2016,
-      "make": "Honda",
-      "model": "Odyssey EX/No Reported Accidents/Locally Owned/3.5L V6",
-      "condition": "used",
-      "price": 15954.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Honda Odyssey EX/No Reported Accidents/Locally Owned/3.5L V6",
-      "vin": "5FNRL5H4XGB501220",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8af54e676391.html",
-      "year": 2016,
-      "make": "Honda",
-      "model": "Odyssey EX/No Reported Accidents/Locally Owned/3.5L V6",
-      "condition": "used",
-      "price": 15954.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Hyundai Santa Fe Sport AWD 4dr 2.0T Limited | Keyless entry | Bluetooth inegration | Heated seats | Memory seats |",
-      "vin": "5XYZUDLA9GG369953",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/69ab90e9fd75.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 15591.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2016 Hyundai Santa Fe Sport AWD 4dr 2.0T Limited | Keyless entry | Bluetooth inegration | Heated seats | Memory seats |",
-      "vin": "5XYZUDLA9GG369953",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/69ab90e9fd75.html",
-      "year": 2016,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 15591.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Alfa Romeo Giulia TI | Luxury Leather Trim | No Reported Accidents!",
-      "vin": "ZARFAECN9H7561902",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/ee40e1af1ce7.html",
-      "year": 2017,
-      "make": "Alfa",
-      "model": "Romeo Giulia TI",
-      "condition": "used",
-      "price": 16475.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Alfa Romeo Giulia TI | Luxury Leather Trim /Locally Owned",
-      "vin": "ZARFAECN9H7561902",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/ee40e1af1ce7.html",
-      "year": 2017,
-      "make": "Alfa",
-      "model": "Romeo Giulia TI",
-      "condition": "used",
-      "price": 16475.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 BMW X1 xDrive28i",
-      "vin": "WBXHT3C36H5F86175",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/749e926ec95d.html",
-      "year": 2017,
-      "make": "BMW",
-      "model": "X1",
-      "condition": "used",
-      "price": 19888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 BMW X1 xDrive28i AWD /2.0 1-4L Turbocharged Engine/Cruise Control/Keyless Entry/Bluetooth Audio",
-      "vin": "WBXHT3C36H5F86175",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/749e926ec95d.html",
-      "year": 2017,
-      "make": "BMW",
-      "model": "X1 xDrive28i AWD /2.0 1-4L Turbocharged Engine/Cruise Control/Keyless Entry/Bluetooth Audio",
-      "condition": "used",
-      "price": 17995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Escape SE",
-      "vin": "1FMCU9G95HUB18538",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/03f37770a299.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 13997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Ford Escape SE /4WD/2.0L Ecoboost Engine/ keyless Entry /Low Km's/Locally Owned",
-      "vin": "1FMCU9G95HUB18538",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/03f37770a299.html",
-      "year": 2017,
-      "make": "Ford",
-      "model": "Escape SE /4WD/2.0L Ecoboost Engine/ keyless Entry /Low Km's/Locally Owned",
-      "condition": "used",
-      "price": 13997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Jeep Grand Cherokee Limited 4WD | Power Sunroof!",
-      "vin": "1C4RJFBG1HC612137",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/1769e8298512.html",
-      "year": 2017,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 19897.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Jeep Grand Cherokee Limited 4WD | Power Sunroof!",
-      "vin": "1C4RJFBG1HC612137",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/1769e8298512.html",
-      "year": 2017,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 19897.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Nissan Qashqai S",
-      "vin": "JN1BJ1CR2HW114826",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f87dc622dd38.html",
-      "year": 2017,
-      "make": "Nissan",
-      "model": "Qashqai",
-      "condition": "used",
-      "price": 14988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Nissan Qashqai SV/AWD/Sunroof/Locally Owned Island Vehicle/Low Km's",
-      "vin": "JN1BJ1CR2HW114826",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f87dc622dd38.html",
-      "year": 2017,
-      "make": "Nissan",
-      "model": "Qashqai SV/AWD/Sunroof/Locally Owned Island Vehicle/Low Km's",
-      "condition": "used",
-      "price": 14988.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Toyota 4Runner SR5",
+      "name": "2017 Toyota 4Runner 4WD 4dr V6 SR5| One Owner| No Reported Accidents| BC Owned|",
       "vin": "JTEBU5JR5H5447439",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/16016fe50a0c.html",
       "year": 2017,
       "make": "Toyota",
       "model": "4Runner",
       "condition": "used",
-      "price": 37899.0,
+      "price": 34888.0,
       "price_currency": "CAD"
     },
     {
@@ -226,14 +46,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Jeep Compass Trailhawk 4x4 | GPS Navigation | Remote Start!",
+      "name": "2018 Jeep Compass Trailhawk 4x4 | GPS Navigation | Remote Start | Keyless Entry | One Owner | No Reported Accidents",
       "vin": "3C4NJDDB2JT326165",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b6d18f4cdadc.html",
       "year": 2018,
       "make": "Jeep",
       "model": "Compass",
       "condition": "used",
-      "price": 19997.0,
+      "price": 18499.0,
       "price_currency": "CAD"
     },
     {
@@ -248,7 +68,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 RAM 1500 Harvest",
+      "name": "2018 RAM 1500 Harvest 4x4 Quad Cab 6'4 Box *Ltd Avail* | Cruise Control| Keyless Entry| Good Reliability|",
       "vin": "1C6RR7GT1JS181080",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/50a02332f3c4.html",
       "year": 2018,
@@ -292,35 +112,37 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Jeep Grand Cherokee Altitude 4x4 | No Reported Accidents!",
-      "vin": "1C4RJFAG2KC680102",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8343bfffcbe0.html",
+      "name": "2019 Jeep Cherokee Trailhawk Elite 4x4 | Trailer Tow Group | Panoramic Sunroof | Limited Slip Differential",
+      "vin": "1C4PJMBN3KD277605",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/bef32ccb7904.html",
       "year": 2019,
       "make": "Jeep",
-      "model": "Grand Cherokee",
+      "model": "Cherokee",
       "condition": "used",
-      "price": 28965.0,
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Jeep Grand Cherokee Altitude 4x4 | No Reported Accidents | Keyless Entry | Blindspot Monitor| Low Km's | Locally Owned",
-      "vin": "1C4RJFAG2KC680102",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8343bfffcbe0.html",
+      "name": "2019 Jeep Cherokee Trailhawk Elite 4x4 | Trailer Tow Group | Panoramic Sunroof | Limited Slip Differential",
+      "vin": "1C4PJMBN3KD277605",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/bef32ccb7904.html",
       "year": 2019,
       "make": "Jeep",
-      "model": "Grand Cherokee",
+      "model": "Cherokee",
       "condition": "used",
-      "price": 25517.0,
+      "price": 20995.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 RAM 1500 Rebel",
-      "vin": "1C6SRFLT1KN768137",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/d124f12e5b4c.html",
+      "name": "2019 RAM 1500 Classic Crew Cab Express 4x4 Crew Cab 5'7 Box | No Reported Accidents | Great Reliability | BC Owned |",
+      "vin": "3C6RR7KT0KG601945",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8462b8e3f6ed.html",
       "year": 2019,
       "make": "RAM",
-      "model": "1500",
-      "condition": "used"
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 25994.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2019 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box| No Reported Accidents| Good Reliability| Bluetooth| Traction Control|",
@@ -334,18 +156,40 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford F-350 Super Duty ",
+      "name": "2019 RAM 1500 Classic Crew Cab Express 4x4 Crew Cab 5'7 Box | No Reported Accidents | Great Reliability | BC Owned |",
+      "vin": "3C6RR7KT0KG601945",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8462b8e3f6ed.html",
+      "year": 2019,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 25994.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box| No Reported Accidents| Good Reliability| Bluetooth| Traction Control|",
+      "vin": "1C6SRFLT1KN768137",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/d124f12e5b4c.html",
+      "year": 2019,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 39210.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Ford F-350 Super Duty 4x4 | Keyless Entry| Backup Camera| Universal Garage Opener| BC Owned|",
       "vin": "1FT8W3BT6LEC84039",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/0bb7ba268d20.html",
       "year": 2020,
       "make": "Ford",
       "model": "F-350",
       "condition": "used",
-      "price": 72651.0,
+      "price": 69994.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Ford Fusion SE",
+      "name": "2020 Ford Fusion SE FWD| Cruise Control| Advanced Traction Stability System| One Owner| No Reported Accidents",
       "vin": "3FA6P0HD0LR120887",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/58ec44fd45ec.html",
       "year": 2020,
@@ -389,15 +233,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Jeep Wrangler Sport S 4x4 | No Reported Accidents| Cruise Control| Aluminum Wheels| Backup Camera|",
-      "vin": "1C4GJXAG5LW274991",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/1c32fb54e56d.html",
-      "year": 2020,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used"
-    },
-    {
       "name": "2020 Jeep Wrangler Sahara| 4x4 | Keyless Start| Bluetooth| Locally Owned| Spare Tire|",
       "vin": "1C4HJXEN5LW212293",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/eed123eb6512.html",
@@ -409,45 +244,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Jeep Wrangler Sport S 4x4 | No Reported Accidents| Cruise Control| Aluminum Wheels| Backup Camera|",
-      "vin": "1C4GJXAG5LW274991",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/1c32fb54e56d.html",
-      "year": 2020,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used"
-    },
-    {
-      "name": "2021 Ford Escape SE",
+      "name": "2021 Ford Escape SE AWD | BC Owned Vehicle | Post Crash Alert System | Remote Start | Heated Front Seats",
       "vin": "1FMCU9G60MUA53050",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/02c3f5f78218.html",
       "year": 2021,
       "make": "Ford",
       "model": "Escape",
       "condition": "used",
-      "price": 22987.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Ford Expedition XLT 4x4",
-      "vin": "1FMJU1JT4MEA47060",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f777a7f95c00.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "Expedition",
-      "condition": "used",
-      "price": 49359.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Ford F-150 4x4|Locally Owned| Service Records!",
-      "vin": "1FTFW1E88MKE09869",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/ce0179087d20.html",
-      "year": 2021,
-      "make": "Ford",
-      "model": "F-150 4x4",
-      "condition": "used",
-      "price": 41512.0,
+      "price": 17998.0,
       "price_currency": "CAD"
     },
     {
@@ -462,25 +266,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford Expedition XLT 4x4| Low Km's| Wireless Charging| Universal Garage Opener| BC Owned|",
-      "vin": "1FMJU1JT4MEA47060",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f777a7f95c00.html",
+      "name": "2021 GMC Sierra 1500 4WD Crew Cab 147 SLE | X31 Off Road Package | 3.6 I-6 Turbocharged Diesel | Locally Owned",
+      "vin": "1GTU9BET8MZ434495",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/36a9213a34a9.html",
       "year": 2021,
-      "make": "Ford",
-      "model": "Expedition",
+      "make": "GMC",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 45838.0,
+      "price": 38456.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford F-150 4x4|Locally Owned| Service Records Available| Trailer Sway Control| Lane Keep Assist| Keyless Entry|",
-      "vin": "1FTFW1E88MKE09869",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/ce0179087d20.html",
+      "name": "2021 GMC Sierra 1500 4WD Crew Cab 147 SLE | X31 Off Road Package | 3.6 I-6 Turbocharged Diesel | Locally Owned",
+      "vin": "1GTU9BET8MZ434495",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/36a9213a34a9.html",
       "year": 2021,
-      "make": "Ford",
-      "model": "F-150 4x4",
+      "make": "GMC",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 37614.0,
+      "price": 38456.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Honda Passport Sport AWD | BC Owned Vehicle | 3.5L V6 Engine | Remote Engine Start | Under Floor Cargo Storage",
+      "vin": "5FNYF8H28MB502140",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/3c5854652397.html",
+      "year": 2021,
+      "make": "Honda",
+      "model": "Passport",
+      "condition": "used",
+      "price": 32994.0,
       "price_currency": "CAD"
     },
     {
@@ -503,6 +318,61 @@
       "model": "Kona",
       "condition": "used",
       "price": 21989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Jeep Grand Cherokee Altitude",
+      "vin": "1C4RJFAG9MC654163",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8cce04eebc34.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "condition": "used",
+      "price": 26973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Kia Seltos SX Turbo AWD | No Reported Accidents | BC Owned Vehicle | 1.6L Turbocharged Engine | Heated Seats",
+      "vin": "KNDETCA20M7154767",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f48c8e5c9cbd.html",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "used",
+      "price": 20995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Kia Sportage EX |BC Owned | Heated Front Seats | Blind-Spot Monitor | Power Liftgate |",
+      "vin": "KNDPNCAC1M7920811",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/82b386aba9e0.html",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 24518.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Kia Seltos SX Turbo AWD | No Reported Accidents | BC Owned Vehicle | 1.6L Turbocharged Engine | Heated Seats",
+      "vin": "KNDETCA20M7154767",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f48c8e5c9cbd.html",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Seltos",
+      "condition": "used",
+      "price": 20995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Kia Sportage EX |BC Owned | Heated Front Seats | Blind-Spot Monitor | Power Liftgate |",
+      "vin": "KNDPNCAC1M7920811",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/82b386aba9e0.html",
+      "year": 2021,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "used",
+      "price": 24518.0,
       "price_currency": "CAD"
     },
     {
@@ -550,6 +420,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 RAM 1500 Classic Crew Cab Express 4x4 Crew Cab 5'7 Box | 5.7L V8 Engine | Traction Control | No Reported Accidents",
+      "vin": "3C6RR7KT6MG694196",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/448ee6b09200.html",
+      "year": 2021,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 31743.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 RAM 1500 Classic Crew Cab Express 4x4 Crew Cab 5'7 Box | 5.7L V8 Engine | Traction Control | No Reported Accidents",
+      "vin": "3C6RR7KT6MG694196",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/448ee6b09200.html",
+      "year": 2021,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 31743.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Toyota Highlander XLE AWD",
       "vin": "5TDGZRBH3MS106537",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/34426ae2ac5a.html",
@@ -561,6 +453,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2021 Toyota RAV4 Hybrid XLE | BC Owned Vehicle | 2.5L 4 Cylinder Hybrid Engine | Push Button Start",
+      "vin": "2T3RWRFVXMW109970",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b96b7dc8320c.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "condition": "used",
+      "price": 39988.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2021 Toyota Highlander XLE AWD| BC Owned| 3.5L 6 Cylinder| Service Records Available|",
       "vin": "5TDGZRBH3MS106537",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/34426ae2ac5a.html",
@@ -569,6 +472,17 @@
       "model": "Highlander",
       "condition": "used",
       "price": 39340.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Toyota RAV4 Hybrid XLE | BC Owned Vehicle | 2.5L 4 Cylinder Hybrid Engine | Push Button Start",
+      "vin": "2T3RWRFVXMW109970",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b96b7dc8320c.html",
+      "year": 2021,
+      "make": "Toyota",
+      "model": "RAV4 Hybrid",
+      "condition": "used",
+      "price": 39988.0,
       "price_currency": "CAD"
     },
     {
@@ -616,40 +530,29 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-150 XLT 4WD SuperCrew 6.5' Box | No Reported Accidents | BC Vehicle!",
-      "vin": "1FTFW1E80NKD59129",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f8d1a1a91237.html",
+      "name": "2022 Ford F-150 4x4|Locally Owned| Service Records | Trailer Tow Package | XTR Package",
+      "vin": "1FTFW1E87NFA82777",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b84534a7a7f2.html",
       "year": 2022,
       "make": "Ford",
-      "model": "F-150",
+      "model": "F-150 4x4",
       "condition": "used",
-      "price": 46999.0,
+      "price": 35570.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Ford F-150 XLT 4WD SuperCrew 6.5' Box | No Reported Accidents | BC Vehicle| Keyless Entry| Trailer Sway Control",
-      "vin": "1FTFW1E80NKD59129",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f8d1a1a91237.html",
+      "name": "2022 Ford F-150 4x4|Locally Owned| Service Records | Trailer Tow Package | XTR Package",
+      "vin": "1FTFW1E87NFA82777",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b84534a7a7f2.html",
       "year": 2022,
       "make": "Ford",
-      "model": "F-150",
+      "model": "F-150 4x4",
       "condition": "used",
-      "price": 39385.0,
+      "price": 35570.0,
       "price_currency": "CAD"
     },
     {
       "name": "2022 Jeep Grand Cherokee Limited 4x4 | Heated & Ventilated Seats!",
-      "vin": "1C4RJHBG8N8531422",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/5c80e380aecf.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Grand Cherokee",
-      "condition": "used",
-      "price": 47850.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Jeep Grand Cherokee Limited 4x4 | Heated & Ventilated Seats| Cross-Traffic Alert| Blindspot Monitor| Bluetooth|",
       "vin": "1C4RJHBG8N8531422",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/5c80e380aecf.html",
       "year": 2022,
@@ -682,6 +585,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Mitsubishi Outlander PHEV SE S-AWC | 8 Inch Touchscreen | Fast Charging | Push-Button Start",
+      "vin": "JA4J2VA78NZ607266",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/e36b450609b2.html",
+      "year": 2022,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "used",
+      "price": 29877.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Mitsubishi Mirage ES | FWD | Backup Camera | Rain-Sensing Windshield Wipers | Steering Wheel Audio Controls!",
       "vin": "ML32AUHJ2NH003956",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/9d6a518bd26f.html",
@@ -704,6 +618,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 Mitsubishi Outlander PHEV SE S-AWC | 8 Inch Touchscreen | Fast Charging | Push-Button Start",
+      "vin": "JA4J2VA78NZ607266",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/e36b450609b2.html",
+      "year": 2022,
+      "make": "Mitsubishi",
+      "model": "Outlander PHEV",
+      "condition": "used",
+      "price": 29877.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 RAM 1500 Classic Crew Cab Warlock 4x4 Crew Cab 5'7 Box | Dealer Serviced | Locally Owned BC Vehicle!",
       "vin": "1C6RR7LT3NS163773",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/cb112ad06f9e.html",
@@ -712,6 +637,17 @@
       "model": "1500 Classic",
       "condition": "used",
       "price": 39999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 RAM 1500 Classic Crew Cab Warlock 4x4 Crew Cab 5'7 Box | Luxury Group | Low Km's | 3.6L V6 Engine |",
+      "vin": "1C6RR7LG9NS196022",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/55d62fca3ed2.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 36899.0,
       "price_currency": "CAD"
     },
     {
@@ -748,6 +684,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Rebel Level 2 Equipment Group | 5.7L V8 Engine | No Reported Accidents",
+      "vin": "1C6SRFLT7NN337967",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/eacead751fa5.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 38473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 RAM 1500 Sport 4x4 Crew Cab 5'7 Box | 5.7L V8 Engine | Limited Slip Differential | Heated Front Seats",
+      "vin": "1C6SRFVT0NN374842",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/c9b4f504c6cd.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 40998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 RAM 1500 Classic Crew Cab Warlock 4x4 Crew Cab 5'7 Box | Dealer Serviced | Locally Owned BC Vehicle!",
       "vin": "1C6RR7LT3NS163773",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/cb112ad06f9e.html",
@@ -756,6 +714,17 @@
       "model": "1500 Classic",
       "condition": "used",
       "price": 39999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 RAM 1500 Classic Crew Cab Warlock 4x4 Crew Cab 5'7 Box | Luxury Group | Low Km's | 3.6L V6 Engine |",
+      "vin": "1C6RR7LG9NS196022",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/55d62fca3ed2.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500 Classic",
+      "condition": "used",
+      "price": 36899.0,
       "price_currency": "CAD"
     },
     {
@@ -770,14 +739,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500 Limited Longhorn 4x4 Crew Cab 5'7 Box | WiFi hotspot | Keyless entry | Cruise control |",
+      "name": "2022 RAM 1500 Limited Longhorn 4x4 Crew Cab 5'7 Box | WiFi hotspot | Keyless entry | Cruise control | Bluetooth|",
       "vin": "1C6SRFKM2NN343539",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/3d1cd7d3c00b.html",
       "year": 2022,
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 49563.0,
+      "price": 39996.0,
       "price_currency": "CAD"
     },
     {
@@ -792,6 +761,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2022 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Rebel Level 2 Equipment Group | 5.7L V8 Engine | No Reported Accidents",
+      "vin": "1C6SRFLT7NN337967",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/eacead751fa5.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 38473.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 RAM 1500 Sport 4x4 Crew Cab 5'7 Box | 5.7L V8 Engine | Limited Slip Differential | Heated Front Seats",
+      "vin": "1C6SRFVT0NN374842",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/c9b4f504c6cd.html",
+      "year": 2022,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 40998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Subaru Outback Limited XT | AWD | BC Owned | 11.6 Inch Touchscreen |  Lane Keep Assist |",
+      "vin": "4S4BTHND9N3177612",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b2fb1632e2cf.html",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 33897.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Subaru Outback Limited XT | AWD | BC Owned | 11.6 Inch Touchscreen |  Lane Keep Assist |",
+      "vin": "4S4BTHND9N3177612",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b2fb1632e2cf.html",
+      "year": 2022,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 33897.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2022 Toyota Corolla LE CVT/No Reported Accidents/Service Records Available/BC Owned",
       "vin": "5YFBPMBEXNP313431",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/a7003d214b29.html",
@@ -847,18 +860,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford Bronco Sport Big Bend 4x4",
+      "name": "2023 Ford Bronco Sport Big Bend 4x4 | Hill Start Assist | Heated Front Seats | No Reported Accidents | BC Owned",
       "vin": "3FMCR9B60PRD57838",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f3a8d600dc5a.html",
       "year": 2023,
       "make": "Ford",
       "model": "Bronco Sport",
       "condition": "used",
-      "price": 27985.0,
+      "price": 22298.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 ",
+      "name": "2023 Ford F-150 F-150 4x4 | Lane-Keep Assist| Keyless Entry| No Reported Accidents| Regularly Serviced|",
       "vin": "1FTFW1E86PFA87391",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/0f7a539fec0e.html",
       "year": 2023,
@@ -869,14 +882,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-350 Super Duty XLT 4WD / BACK UP CAMERA / LONGBOX!!",
+      "name": "2023 Ford F-350 Super Duty XLT 4WD Crew Cab 8' Box| Low Km's| Backup Camera| Trailer Sway Control| Keyless Entry|",
       "vin": "1FT8W3BT6PEC52486",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/404f11a5a4d7.html",
       "year": 2023,
       "make": "Ford",
       "model": "F-350",
       "condition": "used",
-      "price": 72369.0,
+      "price": 64944.0,
       "price_currency": "CAD"
     },
     {
@@ -891,25 +904,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 GMC Acadia AWD 4dr AT4  | Heated Seats | Power Liftgate | Backup Camera | Blind Spot Monitor",
+      "name": "2023 GMC Acadia AWD 4dr AT4  | Heated Seats | Power Liftgate | Backup Camera | Blind Spot Monitor| Low Km's|",
       "vin": "1GKKNLLS3PZ250786",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/4074f8944f32.html",
       "year": 2023,
       "make": "GMC",
       "model": "Acadia",
       "condition": "used",
-      "price": 45987.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Hyundai Kona 2.0L Preferred FWD | Heated Seats | Heated Steering Wheel | Backup Camera | Blind Spot Monitor",
-      "vin": "KM8K22AB8PU942603",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/91ee1229541c.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 24988.0,
+      "price": 38922.0,
       "price_currency": "CAD"
     },
     {
@@ -946,17 +948,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Hyundai Kona 2.0L Preferred FWD | Heated Seats | Heated Steering Wheel | Backup Camera | Blind Spot Monitor",
-      "vin": "KM8K22AB8PU942603",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/91ee1229541c.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Kona",
-      "condition": "used",
-      "price": 24988.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Hyundai Santa Fe Ultimate Calligraphy AWD| Great Reliability| No Reported Accidents| BC Owned| 2.5 I-4 Turbocharged|",
       "vin": "5NMS5DAL0PH566535",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/75c3db116cf8.html",
@@ -975,18 +966,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 29899.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Hyundai Venue Preferred | BC Vehicle | Heated Seats!",
-      "vin": "KMHRC8A32PU257360",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b8e862bbe4c6.html",
-      "year": 2023,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 22987.0,
+      "price": 24966.0,
       "price_currency": "CAD"
     },
     {
@@ -1001,6 +981,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Jeep Compass Trailhawk Elite 4x4 | Sun & Sound Group | Cross-Traffic Alert | 2.0L l-4 Turbocharged Engine",
+      "vin": "3C4NJDDN8PT538524",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/6e9d1ea3543b.html",
+      "year": 2023,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
+    },
+    {
       "name": "2023 Jeep Grand Cherokee 4xe 4x4| Dual Pane Sunroof|Remote Engine Start| No Reported Accidents| Locally Owned|",
       "vin": "1C4RJYB65P8788578",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b66327e46b7d.html",
@@ -1012,7 +1001,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Jeep Cherokee Altitude",
+      "name": "2023 Jeep Cherokee Altitude 4x4| Keyless Entry| Bluetooth| Blindspot Monitor| Cross-Traffic Alert|",
       "vin": "1C4PJMMB6PD113453",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/3e15eedbebbe.html",
       "year": 2023,
@@ -1023,7 +1012,18 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Jeep Grand Cherokee 4xe Dual Pane Sunroof, Remote Engine Start",
+      "name": "2023 Jeep Compass Trailhawk Elite 4x4 | Sun & Sound Group | Cross-Traffic Alert | 2.0L l-4 Turbocharged Engine",
+      "vin": "3C4NJDDN8PT538524",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/6e9d1ea3543b.html",
+      "year": 2023,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used",
+      "price": 29989.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Jeep Grand Cherokee 4xe 4x4| Dual Pane Sunroof|Remote Engine Start| No Reported Accidents| Locally Owned|",
       "vin": "1C4RJYB65P8788578",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b66327e46b7d.html",
       "year": 2023,
@@ -1034,25 +1034,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Lexus ES ES 300h | No Reported Accidents | One Owner| BC Owned| Service Records Available|",
-      "vin": "58AB21B11PU013779",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/4043fc5491f3.html",
+      "name": "2023 Kia Sportage EX AWD | Low Km's | BC Owned Vehicle | 12.3 Inch Touchscreen | Downhill Brake Control",
+      "vin": "KNDPVCAF0P7181770",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/dcfd1e7337f1.html",
       "year": 2023,
-      "make": "Lexus",
-      "model": "ES",
+      "make": "Kia",
+      "model": "Sportage",
       "condition": "used",
-      "price": 41210.0,
+      "price": 30899.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Lexus ES ES 300h | No Reported Accidents | One Owner!",
+      "name": "2023 Lexus ES Hybrid ES 300h | No Reported Accidents | One Owner| BC Owned| Service Records Available|",
       "vin": "58AB21B11PU013779",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/4043fc5491f3.html",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/419b6c7ac0ec.html",
       "year": 2023,
       "make": "Lexus",
-      "model": "ES",
+      "model": "ES Hybrid",
       "condition": "used",
-      "price": 46206.0,
+      "price": 39783.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Lexus ES Hybrid ES 300h | No Reported Accidents | One Owner| BC Owned| Service Records Available|",
+      "vin": "58AB21B11PU013779",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/419b6c7ac0ec.html",
+      "year": 2023,
+      "make": "Lexus",
+      "model": "ES Hybrid",
+      "condition": "used",
+      "price": 39783.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Mazda CX-5 Premium | One Owner | BC Owned |  No Reported Accidents | Great Reliability |",
+      "vin": "JM3KFBDM9P0225888",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8e0c8b168785.html",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 37899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Mazda CX-5 Premium | One Owner | BC Owned |  No Reported Accidents | Great Reliability |",
+      "vin": "JM3KFBDM9P0225888",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/8e0c8b168785.html",
+      "year": 2023,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 37899.0,
       "price_currency": "CAD"
     },
     {
@@ -1067,14 +1100,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Mercedes-Benz GLC Coupe GLC 300 4MATIC Coupe | No Reported Accidents!",
+      "name": "2023 Mercedes-Benz GLC Coupe GLC 300 4MATIC Coupe | No Reported Accidents| BC Owned|",
       "vin": "W1N0J8EBXPG159124",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/052deb4e0e81.html",
       "year": 2023,
       "make": "Mercedes-Benz",
       "model": "GLC",
       "condition": "used",
-      "price": 49650.0,
+      "price": 39368.0,
       "price_currency": "CAD"
     },
     {
@@ -1096,29 +1129,7 @@
       "make": "Mitsubishi",
       "model": "Eclipse Cross",
       "condition": "used",
-      "price": 29997.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota Highlander LE AWD| No Reported Accidents| Locally Owned| Service Records Available|",
-      "vin": "5TDKDRBH3PS514422",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/abe2b224b224.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Highlander",
-      "condition": "used",
-      "price": 39835.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota Highlander LE AWD| No Reported Accidents| Locally Owned| Service Records Available|",
-      "vin": "5TDKDRBH3PS514422",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/abe2b224b224.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Highlander",
-      "condition": "used",
-      "price": 39835.0,
+      "price": 21787.0,
       "price_currency": "CAD"
     },
     {
@@ -1133,25 +1144,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Volkswagen Taos Trendline 4MOTION *Ltd Avail*",
+      "name": "2023 Volkswagen Taos Trendline 4MOTION *Ltd Avail* | BC Owned | 1.5L I-4 Turbocharged Engine",
       "vin": "3VVAX7B22PM322929",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/375619c20f86.html",
       "year": 2023,
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 25999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Colorado 4WD Work Truck|Advanced Safety Features, Backup Camera, Bluetooth Connectivity, Satellite Radio, Key",
-      "vin": "1GCPTBEK4R1256158",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/fe4abd80e474.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "used",
-      "price": 39276.0,
+      "price": 19740.0,
       "price_currency": "CAD"
     },
     {
@@ -1188,25 +1188,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Colorado 4WD Work Truck|Advanced Safety Features, Backup Camera, Bluetooth Connectivity, Satellite Radio, Key",
-      "vin": "1GCPTBEK4R1256158",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/fe4abd80e474.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "used",
-      "price": 43255.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chevrolet Colorado 4WD Crew Cab ZR2 | Backup Camera | Heated Front Seats | Remote Starter | Bluetooth®",
+      "name": "2024 Chevrolet Colorado 4WD Crew Cab ZR2 | Backup Camera | Heated Front Seats | Remote Starter | Bluetooth®| One Owner|",
       "vin": "1GCPTFEKXR1244281",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/daaafff6735a.html",
       "year": 2024,
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used",
-      "price": 59899.0,
+      "price": 54399.0,
       "price_currency": "CAD"
     },
     {
@@ -1217,7 +1206,7 @@
       "make": "Chevrolet",
       "model": "Malibu",
       "condition": "used",
-      "price": 28978.0,
+      "price": 19770.0,
       "price_currency": "CAD"
     },
     {
@@ -1265,25 +1254,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chrysler Pacifica Touring-L FWD| Lane Keep Assist|Climate Control| Bluetooth|Great Reliability|No Reported Accidents|",
-      "vin": "2C4RC1BG2RR158986",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/205909e5bba1.html",
-      "year": 2024,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 35658.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chrysler Grand Caravan SXT | Heated Seats | Remote Start!",
+      "name": "2024 Chrysler Grand Caravan SXT | Heated Seats | Remote Start| Heated Seats/Steering Wheel| Traction Control| 3rd Row Seats|",
       "vin": "2C4RC1ZG3RR199472",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b7b720f5a0d3.html",
       "year": 2024,
       "make": "Chrysler",
       "model": "Grand Caravan",
       "condition": "used",
-      "price": 42999.0,
+      "price": 33641.0,
       "price_currency": "CAD"
     },
     {
@@ -1306,17 +1284,6 @@
       "model": "Grand Caravan",
       "condition": "used",
       "price": 36887.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Chrysler Pacifica Touring-L FWD| Lane Keep Assist|Climate Control| Bluetooth|Great Reliability|No Reported Accidents|",
-      "vin": "2C4RC1BG2RR158986",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/205909e5bba1.html",
-      "year": 2024,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "used",
-      "price": 35658.0,
       "price_currency": "CAD"
     },
     {
@@ -1463,17 +1430,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Santa Fe Ultimate Calligraphy AWD | One Owner | No Accidents| Bluetooth| Cross-Traffic Alert|Traction Control",
-      "vin": "5NMP5DGL2RH036034",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/52ec05b49006.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 42994.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Hyundai Kona Preferred AWD | No Reported Accidents | BC Vehicle!",
       "vin": "KM8HBCAB6RU166295",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/76a3d45b4768.html",
@@ -1485,17 +1441,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Hyundai Santa Fe Ultimate Calligraphy AWD | One Owner | No Accidents| Bluetooth| Cross-Traffic Alert|Traction Control",
-      "vin": "5NMP5DGL2RH036034",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/52ec05b49006.html",
-      "year": 2024,
-      "make": "Hyundai",
-      "model": "Santa Fe",
-      "condition": "used",
-      "price": 42994.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Jeep Compass Sport 4x4 | No Accidents | Locally Owned BC Vehicle | Dealer Serviced!",
       "vin": "3C4NJDAN5RT593617",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/b9fdbaa56c99.html",
@@ -1559,6 +1504,28 @@
       "model": "Wrangler",
       "condition": "used",
       "price": 68999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-30 GS AWD | BC Owned Vehicle | Heated Seats | Heated Steering Wheel | Adaptive Cruise Control",
+      "vin": "3MVDMBCM3RM675964",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/d03392de9155.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "used",
+      "price": 33899.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mazda CX-30 GS AWD | BC Owned Vehicle | Heated Seats | Heated Steering Wheel | Adaptive Cruise Control",
+      "vin": "3MVDMBCM3RM675964",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/d03392de9155.html",
+      "year": 2024,
+      "make": "Mazda",
+      "model": "CX-30",
+      "condition": "used",
+      "price": 33899.0,
       "price_currency": "CAD"
     },
     {
@@ -1606,14 +1573,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 RAM 1500 Classic Crew Cab Tradesman",
+      "name": "2024 RAM 1500 Classic Crew Cab Tradesman 4x4 Crew Cab 5'7 Box| Cruise Control| Bluetooth| Heated Mirrors|",
       "vin": "1C6RR7KT4RS196885",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/6e315a59ab7c.html",
       "year": 2024,
       "make": "RAM",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 56985.0,
+      "price": 39465.0,
       "price_currency": "CAD"
     },
     {
@@ -1716,6 +1683,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Ford Escape Platinum AWD | Adaptive Cruise Control | 13.2 Inch Touchscreen | Great Reliability",
+      "vin": "1FMCU9JA3SUB30407",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/49910b5e84d5.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Escape",
+      "condition": "used",
+      "price": 34890.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Ford Escape Platinum AWD | Adaptive Cruise Control | 13.2 Inch Touchscreen | Great Reliability",
+      "vin": "1FMCU9JA3SUB30407",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/49910b5e84d5.html",
+      "year": 2025,
+      "make": "Ford",
+      "model": "Escape",
+      "condition": "used",
+      "price": 34890.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 GMC Sierra 1500 AT4 4WD Crew Cab 147| Good Reliability| BC Owned| Cross Traffic Alert| Heated Seats| Bluetooth",
       "vin": "1GTUUEE89SZ334415",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/62606aa8571f.html",
@@ -1782,14 +1771,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Jeep Compass Sport 4x4  | Heated Seats!",
+      "name": "2025 Jeep Compass Sport 4x4  |Low Km's|Cruise Control | Heated Front Seats|Great Reliability| Locally Owned",
       "vin": "3C4NJDAN6ST538146",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/74101396951c.html",
       "year": 2025,
       "make": "Jeep",
       "model": "Compass",
       "condition": "used",
-      "price": 33999.0,
+      "price": 27891.0,
       "price_currency": "CAD"
     },
     {
@@ -1980,25 +1969,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sportage LX AWD | Good Reliability| No Reported Accidents| BC Owned|",
-      "vin": "KNDPUCDF1S7383251",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/e710db2d3374.html",
+      "name": "2025 Mitsubishi Outlander ES S-AWC | Good Reliability | No Reported Accidents | BC Owned Vehicle | Flexible Cargo Space",
+      "vin": "JA4J4UA89SZ626899",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/7c37555f28e4.html",
       "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
+      "make": "Mitsubishi",
+      "model": "Outlander",
       "condition": "used",
-      "price": 29989.0,
+      "price": 31988.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Kia Sportage LX AWD | Good Reliability| No Reported Accidents| BC Owned|",
-      "vin": "KNDPUCDF1S7383251",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/e710db2d3374.html",
+      "name": "2025 Mitsubishi Outlander ES | Low Km's | Good Reliability | BC Owned Vehicle | No Reported Accidents",
+      "vin": "JA4J4UA89SZ626854",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/549a8b59a3c7.html",
       "year": 2025,
-      "make": "Kia",
-      "model": "Sportage",
+      "make": "Mitsubishi",
+      "model": "Outlander",
       "condition": "used",
-      "price": 29989.0,
+      "price": 31988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mitsubishi Outlander ES S-AWC | Good Reliability | No Reported Accidents | BC Owned Vehicle | Flexible Cargo Space",
+      "vin": "JA4J4UA89SZ626899",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/7c37555f28e4.html",
+      "year": 2025,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used",
+      "price": 31988.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mitsubishi Outlander ES | Low Km's | Good Reliability | BC Owned Vehicle | No Reported Accidents",
+      "vin": "JA4J4UA89SZ626854",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/549a8b59a3c7.html",
+      "year": 2025,
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "condition": "used",
+      "price": 31988.0,
       "price_currency": "CAD"
     },
     {
@@ -2035,6 +2046,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Nissan Rogue SV Moonroof AWD | Heated Front Seats | Heated Steering Wheel | No Reported Accidents | BC Owned",
+      "vin": "JN8BT3BB8SW163287",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/97cb6c98c69a.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 29997.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Nissan Kicks Play SV FWD/Heated Front Seats/ Traction Control/ Hands-Free Assist/ No Reported Accidents",
       "vin": "3N1CP5CV1SL472018",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f1ce0dacffd0.html",
@@ -2060,6 +2082,17 @@
       "name": "2025 Nissan Rogue AWD SV Moonroof| Cruise Control| Keyless Entry| Blindspot Monitor| Good Reliability| BC Owned|",
       "vin": "JN8BT3BB3SW157199",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/49c418878c41.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 29997.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Nissan Rogue SV Moonroof AWD | Heated Front Seats | Heated Steering Wheel | No Reported Accidents | BC Owned",
+      "vin": "JN8BT3BB8SW163287",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/97cb6c98c69a.html",
       "year": 2025,
       "make": "Nissan",
       "model": "Rogue",
@@ -2208,17 +2241,6 @@
       "model": "Charger",
       "condition": "new",
       "price": 76665.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Dodge Durango GT Plus AWD | 10.1 Inch Display | Heated Front Seats | Heated Steering Wheel",
-      "vin": "1C4RDJDG6TC194240",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/929d514997d1.html",
-      "year": 2026,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new",
-      "price": 63480.0,
       "price_currency": "CAD"
     },
     {
@@ -2442,7 +2464,29 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Honda HR-V LX | No Reported Accidents | BC Owned Vehicle | Remote Engine Start | Automatic Climate Control",
+      "vin": "3CZRZ1H31TM100721",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/9047c4b631a3.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "used",
+      "price": 34789.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Honda HR-V LX | No Reported Accidents | BC Owned Vehicle | Remote Engine Start | Automatic Climate Control",
+      "vin": "3CZRZ1H31TM100721",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/9047c4b631a3.html",
+      "year": 2026,
+      "make": "Honda",
+      "model": "HR-V",
+      "condition": "used",
+      "price": 34789.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Compass Sport 4x4| 2.0L I-4 Turbocharged Engine| Low Km's| Traction Control| Cruise Control| Bluetooth|",
       "vin": "3C4NJDANXTT156168",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/f35feae040d6.html",
       "year": 2026,
@@ -2453,7 +2497,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Jeep Compass Sport 4x4| 2.0 I-4 Turbocharged Engine| Lane Keep Assist| Bluetooth| Keyless Start| Low Km's|",
       "vin": "3C4NJDAN0TT153828",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/2199b595c68e.html",
       "year": 2026,
@@ -2464,7 +2508,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass North",
+      "name": "2026 Jeep Compass North 4x4| Great Reliability| No Reported Accidents| Locally Owned|",
       "vin": "3C4NJDBNXTT153401",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/757e19568fbc.html",
       "year": 2026,
@@ -2475,7 +2519,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Jeep Compass Sport 4x4| No Reported Accidents| Locally Owned| Low Km's|",
       "vin": "3C4NJDAN2TT211518",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/3326f4f656d3.html",
       "year": 2026,
@@ -2486,7 +2530,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Jeep Compass Sport 4x4| 2.0 I-4 Turbocharged Engine| Cruise Control| Traction Control| Bluetooth|",
       "vin": "3C4NJDAN8TT242997",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/09487e72eed9.html",
       "year": 2026,
@@ -2497,7 +2541,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Jeep Compass Sport 4x4| 2.0 I-4 Turbocharged Engine| Cruise Control| Traction Control| Bluetooth| Keyless Start|",
       "vin": "3C4NJDAN3TT242986",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/69f1cf5da3ea.html",
       "year": 2026,
@@ -2519,6 +2563,33 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Jeep Compass Sport 4x4 | 2.0L I-4 Turbocharged Engine | Traction Control | Heated Front Seats | Back-Up Camera",
+      "vin": "3C4NJDAN8TT242983",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/49fb726c99e3.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Jeep Compass Sport 4x4 | 2.0L I-4 Turbocharged Engine | Back-Up Camera | Traction Control | Heated Front Seats",
+      "vin": "3C4NJDANXTT242984",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/342885a953ec.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Jeep Compass Sport 4x4 | 2.0L I-4 Turbocharged Engine | Heated Front Seats | Back-Up Camera | Traction Control",
+      "vin": "3C4NJDAN7TT242988",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/aef1206a80b1.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
+    },
+    {
       "name": "2026 Jeep Wrangler Sahara 4 Door 4x4| Keyless Entry| Traction Control| Bluetooth| Heated Seats|",
       "vin": "1C4PJXEG1TW243814",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/c26812dedb2b.html",
@@ -2533,17 +2604,6 @@
       "name": "2026 Jeep Cherokee Laredo 4x4 | 12.3 Inch Display | Heated Front Seats | Heated Steering Wheel",
       "vin": "3C4PJMB28TT229762",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/27cff1082061.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Cherokee",
-      "condition": "new",
-      "price": 47885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Cherokee Laredo 4x4 | 12.3 Inch Display | Heated Front Seats | Heated Steering Wheel",
-      "vin": "3C4PJMB22TT229756",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/c94cbc428870.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Cherokee",
@@ -2695,29 +2755,29 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass North",
+      "name": "2026 Jeep Compass North 4x4 | 10.1 Inch Display | Heated Front Seats | Heated Steering Wheel",
       "vin": "3C4NJDBN9TT155317",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/072a1800535b.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 42580.0,
+      "price": 42980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass North",
+      "name": "2026 Jeep Compass North| 4x4 | Remote Start | Heated Seats | Heated Steering Wheel | 10.1-Inch Touchscreen",
       "vin": "3C4NJDBN9TT155298",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/7698e06be01c.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 42580.0,
+      "price": 42980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass North",
+      "name": "2026 Jeep Compass North| 4x4 | Remote Start | Heated Seats | Heated Steering Wheel | 10.1-Inch Touchscreen",
       "vin": "3C4NJDBN0TT202489",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/b60ed9d8526f.html",
       "year": 2026,
@@ -2728,18 +2788,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass North",
-      "vin": "3C4NJDBN7TT202490",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/b28eebb1ec13.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "new",
-      "price": 42085.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Compass North",
+      "name": "2026 Jeep Compass North| 4x4 | Remote Start | Heated Seats | Heated Steering Wheel | 10.1-Inch Touchscreen",
       "vin": "3C4NJDBN0TT202492",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/d53b503c27dd.html",
       "year": 2026,
@@ -2750,40 +2799,29 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass North",
-      "vin": "3C4NJDBN7TT208810",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/5f8123840ca9.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Compass",
-      "condition": "new",
-      "price": 41585.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Compass North",
+      "name": "2026 Jeep Compass North| 4x4 | Remote Start | Heated Seats | Heated Steering Wheel | 10.1-Inch Touchscreen",
       "vin": "3C4NJDBN0TT208812",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/5053276080a3.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 42085.0,
+      "price": 42485.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass North",
+      "name": "2026 Jeep Compass North | 4x4 | Heated Seats | Heated Steering Wheel | 10.1 Touchscreen",
       "vin": "3C4NJDBN9TT208811",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/7f702063b726.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 42085.0,
+      "price": 42485.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Jeep Compass Sport | 4x4 | Heated Seats | Back-up Camera",
       "vin": "3C4NJDAN9TT242992",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/ba811fb4d7e8.html",
       "year": 2026,
@@ -2794,7 +2832,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Jeep Compass Sport | 4x4 | Heated Seats | Back-Up Camera",
       "vin": "3C4NJDAN0TT242993",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/d178986e1a61.html",
       "year": 2026,
@@ -2805,7 +2843,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport",
+      "name": "2026 Jeep Compass Sport | 4x4 | Heated Seats | Back-up Camera",
       "vin": "3C4NJDAN2TT242994",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/428d67aafd3f.html",
       "year": 2026,
@@ -2816,58 +2854,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Gladiator Sport S",
+      "name": "2026 Jeep Gladiator Sport S 4x4 | 12.3 Inch Display | Traction Control | Off-Road Information Pages",
       "vin": "1C6PJTAG0TL176565",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/d7fa9c84a2c1.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Gladiator",
       "condition": "new",
-      "price": 49888.0,
+      "price": 52480.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Gladiator Mojave X",
+      "name": "2026 Jeep Gladiator Mojave X 4x4 | 12.3 Inch Display | Heated Front Seats | Heated Steering Wheel",
       "vin": "1C6RJTEG2TL176571",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/deedc2f200f4.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Gladiator",
       "condition": "new",
-      "price": 79680.0,
+      "price": 76680.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Gladiator Mojave X",
+      "name": "2026 Jeep Gladiator Mojave X 4x4 | 12.3 Inch Display | Heated Front Seats | Heated Steering Wheel",
       "vin": "1C6RJTEG1TL181096",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/df84685dd00c.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Gladiator",
       "condition": "new",
-      "price": 80275.0,
+      "price": 77275.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Grand Cherokee L Altitude",
+      "name": "2026 Jeep Grand Cherokee L Altitude 4x4 | Adaptive Cruise Control | Heated Front Seats | Heated Steering Wheel",
       "vin": "1C4RJKAR3T8569962",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/5783a4dedeae.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Grand Cherokee L",
       "condition": "new",
-      "price": 69475.0,
+      "price": 66475.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Grand Cherokee L Altitude",
+      "name": "2026 Jeep Grand Cherokee L Altitude 4x4 | Adaptive Cruise Control | Heated Front Seats | Heated Steering Wheel",
       "vin": "1C4RJKAR1T8569961",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/149207a3389f.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Grand Cherokee L",
       "condition": "new",
-      "price": 68880.0,
+      "price": 62879.0,
       "price_currency": "CAD"
     },
     {
@@ -2945,17 +2983,6 @@
       "model": "Wrangler",
       "condition": "new",
       "price": 79950.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Jeep Wrangler Sport",
-      "vin": "1C4PJXAN0TW297805",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/e003357acaa8.html",
-      "year": 2026,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 46585.0,
       "price_currency": "CAD"
     },
     {
@@ -3067,6 +3094,33 @@
       "condition": "used",
       "price": 37390.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Jeep Compass Sport 4x4 | 2.0L I-4 Turbocharged Engine | Traction Control | Heated Front Seats | Back-Up Camera",
+      "vin": "3C4NJDAN8TT242983",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/49fb726c99e3.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Jeep Compass Sport 4x4 | 2.0L I-4 Turbocharged Engine | Back-Up Camera | Traction Control | Heated Front Seats",
+      "vin": "3C4NJDANXTT242984",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/342885a953ec.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
+    },
+    {
+      "name": "2026 Jeep Compass Sport 4x4 | 2.0L I-4 Turbocharged Engine | Heated Front Seats | Back-Up Camera | Traction Control",
+      "vin": "3C4NJDAN7TT242988",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/aef1206a80b1.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Compass",
+      "condition": "used"
     },
     {
       "name": "2026 Jeep Wrangler Sahara 4 Door 4x4| Keyless Entry| Traction Control| Bluetooth| Heated Seats|",
@@ -3542,14 +3596,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Adaptive Cruise Control!",
+      "name": "2026 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Adaptive Cruise Control| No Reported Accidents| Keyless Entry|",
       "vin": "1C6SRFLP3TN182298",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/62dbeb586533.html",
       "year": 2026,
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 69877.0,
+      "price": 59997.0,
       "price_currency": "CAD"
     },
     {
@@ -3583,28 +3637,6 @@
       "model": "1500",
       "condition": "new",
       "price": 63470.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Express",
-      "vin": "1C6SRFGP7TN403041",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/2735cd36cbc4.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 66280.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 1500 Express",
-      "vin": "1C6SRFGP9TN403042",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/2e47cd5db24d.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 66180.0,
       "price_currency": "CAD"
     },
     {
@@ -3663,17 +3695,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 RAM 1500 Big Horn",
-      "vin": "3C6SRFFP0T4178019",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/64f8ec84e227.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 74915.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 RAM 1500 ",
       "vin": "1C6SRFGPXTN403292",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/cf76ea84e802.html",
@@ -3696,6 +3717,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 RAM 1500 Big Horn 4x4 Crew Cab 5'7 Box | Night Edition | Level 2 Equipment Group | 12 Inch Display",
+      "vin": "3C6SRFFP3T4174160",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/dcda82fd5c9d.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "new",
+      "price": 75572.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 RAM 3500 Laramie 4x4 Crew Cab 6'4 Box | Front Heated Seats | Heated Steering Wheel",
       "vin": "3C63R3EL4TG254812",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/ab76e6f9fd18.html",
@@ -3704,28 +3736,6 @@
       "model": "3500",
       "condition": "new",
       "price": 105929.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500 Tradesman 4x4 Crew Cab 8' Box | 8.4 Inch Display | Turbocharged Diesel",
-      "vin": "3C63R3GL2TG295193",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/e764ced9ada3.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 87854.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 RAM 3500 Laramie 4x4 Crew Cab 6'4 Box | 14.4 Inch Display | Front Heated Seats | Heated Steering Wheel",
-      "vin": "3C63R3EL2TG314943",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/6668f6397271.html",
-      "year": 2026,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 113895.0,
       "price_currency": "CAD"
     },
     {
@@ -3803,6 +3813,17 @@
       "model": "3500",
       "condition": "new",
       "price": 92390.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 RAM 3500 Tradesman 4x4 | Parking Assist | Turbo Diesel",
+      "vin": "3C63R3CL5TG308251",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/e74dc27101d8.html",
+      "year": 2026,
+      "make": "RAM",
+      "model": "3500",
+      "condition": "new",
+      "price": 81985.0,
       "price_currency": "CAD"
     },
     {
@@ -4070,80 +4091,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chrysler Grand Caravan SXT",
-      "vin": "2C4RC1ZG6VR551731",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/0a0ae2222990.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "new",
-      "price": 50490.0,
+      "name": "2026 Volkswagen Tiguan Comfortline | Great Reliability | BC Owned Vehicle | 2.0L Turbocharged Engine | Power Liftgate",
+      "vin": "3VVER7RM7TM005905",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/1bf7cf315790.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 37889.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chrysler Grand Caravan SXT",
-      "vin": "2C4RC1ZG6VR554466",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/aef423fff23a.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "new",
-      "price": 50590.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chrysler Grand Caravan SXT",
-      "vin": "2C4RC1ZG2VR618373",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/808f94403998.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "new",
-      "price": 50490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chrysler Grand Caravan SXT",
-      "vin": "2C4RC1ZG0VR618372",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/2f87ab6610c9.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "new",
-      "price": 50590.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chrysler Grand Caravan SXT",
-      "vin": "2C4RC1ZG6VR618702",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/9a46f18796fb.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "new",
-      "price": 49995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chrysler Grand Caravan SXT",
-      "vin": "2C4RC1ZG8VR618703",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/4845e66eae9e.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Grand Caravan",
-      "condition": "new",
-      "price": 50490.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Chrysler Pacifica Select",
-      "vin": "2C4RC1BG1VR558175",
-      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/7b07a415243b.html",
-      "year": 2027,
-      "make": "Chrysler",
-      "model": "Pacifica",
-      "condition": "new",
-      "price": 53590.0,
+      "name": "2026 Volkswagen Tiguan Comfortline | Great Reliability | BC Owned Vehicle | 2.0L Turbocharged Engine | Power Liftgate",
+      "vin": "3VVER7RM7TM005905",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/1bf7cf315790.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used",
+      "price": 37889.0,
       "price_currency": "CAD"
     },
     {
@@ -4221,6 +4187,94 @@
       "model": "Pacifica",
       "condition": "new",
       "price": 53590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chrysler Grand Caravan SXT",
+      "vin": "2C4RC1ZG6VR551731",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/0a0ae2222990.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "new",
+      "price": 50490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chrysler Grand Caravan SXT",
+      "vin": "2C4RC1ZG6VR554466",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/aef423fff23a.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "new",
+      "price": 50590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chrysler Grand Caravan SXT",
+      "vin": "2C4RC1ZG2VR618373",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/808f94403998.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "new",
+      "price": 50490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chrysler Grand Caravan SXT",
+      "vin": "2C4RC1ZG0VR618372",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/2f87ab6610c9.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "new",
+      "price": 50590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chrysler Grand Caravan SXT",
+      "vin": "2C4RC1ZG6VR618702",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/9a46f18796fb.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "new",
+      "price": 49995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chrysler Grand Caravan SXT",
+      "vin": "2C4RC1ZG8VR618703",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/4845e66eae9e.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Grand Caravan",
+      "condition": "new",
+      "price": 50490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chrysler Pacifica Select",
+      "vin": "2C4RC1BG1VR558175",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/7b07a415243b.html",
+      "year": 2027,
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "condition": "new",
+      "price": 53590.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Jeep Grand Wagoneer Overland 4x4 | Heavy Duty Trailer Tow Package | Power deployable running boards",
+      "vin": "1C4SJVDP6VS556948",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/d105c6219e26.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Wagoneer",
+      "condition": "used",
+      "price": 109220.0,
       "price_currency": "CAD"
     },
     {
@@ -4254,6 +4308,17 @@
       "model": "Wrangler",
       "condition": "new",
       "price": 60270.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Jeep Grand Wagoneer Overland 4x4 | Heavy Duty Trailer Tow Package | Power deployable running boards",
+      "vin": "1C4SJVDP6VS556948",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/d105c6219e26.html",
+      "year": 2027,
+      "make": "Jeep",
+      "model": "Grand Wagoneer",
+      "condition": "used",
+      "price": 109220.0,
       "price_currency": "CAD"
     },
     {
@@ -4297,6 +4362,17 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used"
+    },
+    {
+      "name": "2027 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Level 2 Equipment Group | 14.4 Inch Display | Ram Tow Assist Kit",
+      "vin": "1C6SRFLP1VN568608",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/71ffc383eebf.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 94960.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Second Row Heated Seats| Trailer-Brake Control",
@@ -4431,13 +4507,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 RAM 1500",
+      "name": "2027 RAM 1500 Sport 4x4 Crew Cab 5'7 Box | Trailer Tow Group | Dual–Pane Panoramic Sunroof",
       "vin": "3C6SRFVP7V4520506",
       "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/new/9b0570fc7068.html",
       "year": 2027,
       "make": "RAM",
       "model": "1500",
-      "condition": "new"
+      "condition": "new",
+      "price": 81415.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 RAM 1500 Rebel",
@@ -4623,6 +4701,17 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used"
+    },
+    {
+      "name": "2027 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Level 2 Equipment Group | 14.4 Inch Display | Ram Tow Assist Kit",
+      "vin": "1C6SRFLP1VN568608",
+      "url": "https://willyml1979-dotcom.github.io/duncan-chrysler-dodge-jeep-ram-ltd-mirror/used/71ffc383eebf.html",
+      "year": 2027,
+      "make": "RAM",
+      "model": "1500",
+      "condition": "used",
+      "price": 94960.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 RAM 1500 Rebel 4x4 Crew Cab 5'7 Box | Second Row Heated Seats| Trailer-Brake Control",
